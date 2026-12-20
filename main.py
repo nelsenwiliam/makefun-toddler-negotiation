@@ -50,7 +50,7 @@ def _write(line):
 
 
 def main():
-    line = _validate(LINE)
+    line = _validate(LINE.strip())
     path = _write(line)
     print("wrote %d characters to %s" % (len(line), path))
 
